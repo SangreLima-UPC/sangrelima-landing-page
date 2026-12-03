@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SangreLima | Revisar solicitud</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/styles/styles.css">
+  <link rel="stylesheet" href="assets/styles/request.css">
+</head>
+<body data-page="review">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a class="logo" href="index.html" aria-label="SangreLima, ir al inicio">
+        <img class="logo__image" src="assets/images/logo-sangrelima.svg" alt="" width="44" height="44">
+        <span class="logo__text">SangreLima</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" class="req-main">
+    <div class="container req-container">
+
+      <a class="req-back" href="us04-request-center.html">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Volver a centro de salud
+      </a>
+
+      <ol class="req-progress" aria-label="Progreso: paso 3 de 3">
+        <li class="is-done"></li><li class="is-done"></li><li class="is-done"></li>
+      </ol>
+
+      <h1 class="req-title">Revisa tu solicitud</h1>
+      <p class="req-subtitle">Paso 3 de 3: verifica los datos antes de enviar</p>
+
+      <form id="request-form" class="req-card" novalidate>
+        <dl class="req-summary">
+          <div class="req-summary__row">
+            <div><dt>Tipo de sangre</dt><dd id="sum-blood"></dd></div>
+            <a href="us01-new-request.html">Editar</a>
+          </div>
+          <div class="req-summary__row">
+            <div><dt>Unidades</dt><dd id="sum-units"></dd></div>
+            <a href="us01-new-request.html">Editar</a>
+          </div>
+          <div class="req-summary__row">
+            <div><dt>Urgencia</dt><dd id="sum-urgency"></dd></div>
+            <a href="us01-new-request.html">Editar</a>
+          </div>
+          <div class="req-summary__row">
+            <div><dt>Centro de salud</dt><dd id="sum-center"></dd></div>
+            <a href="us04-request-center.html">Editar</a>
+          </div>
+          <div class="req-summary__row">
+            <div><dt>Ubicación</dt><dd id="sum-address"></dd></div>
+            <a href="us04-request-center.html">Editar</a>
+          </div>
+        </dl>
+
+        <div class="req-check">
+          <input type="checkbox" id="confirm-info">
+          <label for="confirm-info">Confirmo que la información es real</label>
+        </div>
+
+        <p id="form-error" class="req-error" role="alert"></p>
+
+        <div class="req-actions">
+          <button class="button button--primary" id="send-request" type="submit" disabled>Enviar solicitud</button>
+        </div>
+      </form>
+
+      <p class="demo-note" style="margin-top: var(--space-3);">US07 · Prototipo académico — datos ilustrativos</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__bottom" style="margin-top: 0; border-top: none; padding-top: var(--space-2);">
+      <p>© <span id="current-year">2026</span> SangreLima. Propuesta académica UPC.</p>
+    </div>
+  </footer>
+
+  <script src="assets/scripts/main.js" defer></script>
+  <script src="assets/scripts/request.js" defer></script>
+</body>
+</html>
