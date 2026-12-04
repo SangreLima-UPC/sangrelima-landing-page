@@ -1,0 +1,281 @@
+/* ==========================================================
+   SangreLima - Request flow (EP01: US01 to US07)
+   Uses the variables defined in styles.css
+   ========================================================== */
+
+.req-main {
+  padding: var(--space-4) 0 var(--space-6);
+}
+
+.req-container {
+  max-width: 600px;
+}
+
+.req-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.req-back:hover {
+  color: var(--color-primary);
+}
+
+.req-progress {
+  display: flex;
+  gap: 6px;
+  margin: var(--space-2) 0 var(--space-3);
+}
+
+.req-progress li {
+  flex: 1;
+  height: 6px;
+  background-color: var(--color-border);
+  border-radius: 999px;
+}
+
+.req-progress li.is-done {
+  background-color: var(--color-primary);
+}
+
+.req-title {
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.req-subtitle {
+  margin-top: 4px;
+  color: var(--color-text-secondary);
+}
+
+.req-card {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-card);
+}
+
+.req-card + .req-card {
+  margin-top: var(--space-2);
+}
+
+.req-card__title {
+  margin-bottom: var(--space-2);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.req-fieldset {
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  border: 0;
+}
+
+.req-legend {
+  display: block;
+  margin-bottom: var(--space-1);
+  padding: 0;
+  font-weight: 600;
+}
+
+.req-options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-1);
+}
+
+.req-options--column {
+  grid-template-columns: 1fr;
+}
+
+.req-options input {
+  position: absolute;
+  opacity: 0;
+}
+
+.req-options label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 var(--space-1);
+  font-weight: 500;
+  text-align: center;
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-small);
+  cursor: pointer;
+}
+
+.req-options label:hover {
+  border-color: var(--color-primary);
+}
+
+.req-options input:checked + label {
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.req-options input:focus-visible + label {
+  outline: 3px solid var(--color-primary-dark);
+  outline-offset: 3px;
+}
+
+.req-stepper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.req-stepper button {
+  width: 48px;
+  height: 48px;
+  font-family: inherit;
+  font-size: 24px;
+  color: var(--color-primary);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.req-stepper button:hover {
+  background-color: var(--color-primary-light);
+}
+
+.req-stepper output {
+  min-width: 2ch;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.req-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.req-input {
+  width: 100%;
+  min-height: 48px;
+  margin-bottom: var(--space-2);
+  padding: 0 var(--space-2);
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+}
+
+.req-check {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.req-check input {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--color-primary);
+}
+
+.req-error {
+  min-height: 24px;
+  margin-bottom: var(--space-1);
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.req-actions {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.req-actions .button {
+  width: 100%;
+}
+
+.req-actions .button:disabled {
+  color: #ffffff;
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.req-summary {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+}
+
+.req-summary__row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.req-summary dt {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.req-summary dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.req-summary a {
+  font-size: 14px;
+  color: var(--color-primary);
+}
+
+.tag--pending {
+  color: var(--color-text);
+  background-color: #fff3e0;
+  border: 1px solid #ffcc80;
+}
+
+.req-timeline li {
+  position: relative;
+  padding: 8px 0 8px var(--space-3);
+  color: var(--color-text-secondary);
+}
+
+.req-timeline li::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  background-color: var(--color-border);
+  border-radius: 50%;
+}
+
+.req-timeline li.is-done {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.req-timeline li.is-done::before {
+  background-color: var(--color-validated);
+}
+
+@media (max-width: 400px) {
+  .req-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
