@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SangreLima | Centro de salud</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/styles/styles.css">
+  <link rel="stylesheet" href="assets/styles/request.css">
+</head>
+<body data-page="center">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a class="logo" href="index.html" aria-label="SangreLima, ir al inicio">
+        <img class="logo__image" src="assets/images/logo-sangrelima.svg" alt="" width="44" height="44">
+        <span class="logo__text">SangreLima</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" class="req-main">
+    <div class="container req-container">
+
+      <a class="req-back" href="us01-new-request.html">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Volver a datos de la sangre
+      </a>
+
+      <ol class="req-progress" aria-label="Progreso: paso 2 de 3">
+        <li class="is-done"></li><li class="is-done"></li><li></li>
+      </ol>
+
+      <h1 class="req-title">Centro de salud</h1>
+      <p class="req-subtitle">Paso 2 de 3: dónde se necesita la sangre</p>
+
+      <form id="request-form" class="req-card" novalidate>
+        <label class="req-label" for="center">Hospital, clínica o banco de sangre</label>
+        <select id="center" class="req-input">
+          <option value="">Selecciona un centro</option>
+          <optgroup label="Hospitales">
+            <option>Hospital Rebagliati</option>
+            <option>Hospital San Felipe</option>
+            <option>Hospital Dos de Mayo</option>
+          </optgroup>
+          <optgroup label="Clínicas">
+            <option>Clínica Javier Prado</option>
+          </optgroup>
+          <optgroup label="Bancos de sangre">
+            <option>Banco de Sangre Central</option>
+          </optgroup>
+        </select>
+
+        <label class="req-label" for="address">Ubicación del centro (dirección o referencia)</label>
+        <input class="req-input" type="text" id="address" placeholder="Ej: Av. Rebagliati 490, Jesús María" autocomplete="off">
+
+        <p id="form-error" class="req-error" role="alert"></p>
+
+        <div class="req-actions">
+          <button class="button button--primary" type="submit">Continuar</button>
+          <a class="button button--secondary" href="us01-new-request.html">Atrás</a>
+        </div>
+      </form>
+
+      <p class="demo-note" style="margin-top: var(--space-3);">US04, US05 · Prototipo académico — datos ilustrativos</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__bottom" style="margin-top: 0; border-top: none; padding-top: var(--space-2);">
+      <p>© <span id="current-year">2026</span> SangreLima. Propuesta académica UPC.</p>
+    </div>
+  </footer>
+
+  <script src="assets/scripts/main.js" defer></script>
+  <script src="assets/scripts/request.js" defer></script>
+</body>
+</html>
