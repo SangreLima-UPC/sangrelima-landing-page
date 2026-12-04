@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SangreLima | Nueva solicitud</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/styles/styles.css">
+  <link rel="stylesheet" href="assets/styles/request.css">
+</head>
+<body data-page="patient">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a class="logo" href="index.html" aria-label="SangreLima, ir al inicio">
+        <img class="logo__image" src="assets/images/logo-sangrelima.svg" alt="" width="44" height="44">
+        <span class="logo__text">SangreLima</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" class="req-main">
+    <div class="container req-container">
+
+      <a class="req-back" href="index.html">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Volver al inicio
+      </a>
+
+      <ol class="req-progress" aria-label="Progreso: paso 1 de 3">
+        <li class="is-done"></li><li></li><li></li>
+      </ol>
+
+      <h1 class="req-title">Nueva solicitud urgente</h1>
+      <p class="req-subtitle">Paso 1 de 3: datos de la sangre requerida</p>
+
+      <form id="request-form" class="req-card" novalidate>
+        <fieldset class="req-fieldset">
+          <legend class="req-legend">Tipo de sangre</legend>
+          <div class="req-options">
+            <input type="radio" name="blood" id="blood-ap" value="A+"><label for="blood-ap">A+</label>
+            <input type="radio" name="blood" id="blood-an" value="A-"><label for="blood-an">A-</label>
+            <input type="radio" name="blood" id="blood-bp" value="B+"><label for="blood-bp">B+</label>
+            <input type="radio" name="blood" id="blood-bn" value="B-"><label for="blood-bn">B-</label>
+            <input type="radio" name="blood" id="blood-abp" value="AB+"><label for="blood-abp">AB+</label>
+            <input type="radio" name="blood" id="blood-abn" value="AB-"><label for="blood-abn">AB-</label>
+            <input type="radio" name="blood" id="blood-op" value="O+"><label for="blood-op">O+</label>
+            <input type="radio" name="blood" id="blood-on" value="O-"><label for="blood-on">O-</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="req-fieldset">
+          <legend class="req-legend" id="units-legend">Unidades necesarias</legend>
+          <div class="req-stepper" role="group" aria-labelledby="units-legend">
+            <button type="button" id="units-minus" aria-label="Disminuir unidades">−</button>
+            <output id="units-value" aria-live="polite">1</output>
+            <button type="button" id="units-plus" aria-label="Aumentar unidades">+</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="req-fieldset">
+          <legend class="req-legend">Nivel de urgencia</legend>
+          <div class="req-options req-options--column">
+            <input type="radio" name="urgency" id="urgency-critical" value="Crítica"><label for="urgency-critical">Crítica</label>
+            <input type="radio" name="urgency" id="urgency-urgent" value="Urgente"><label for="urgency-urgent">Urgente</label>
+            <input type="radio" name="urgency" id="urgency-scheduled" value="Programada"><label for="urgency-scheduled">Programada</label>
+          </div>
+        </fieldset>
+
+        <p id="form-error" class="req-error" role="alert"></p>
+
+        <div class="req-actions">
+          <button class="button button--primary" type="submit">Continuar</button>
+        </div>
+      </form>
+
+      <p class="demo-note" style="margin-top: var(--space-3);">US01, US02, US03, US06 · Prototipo académico — datos ilustrativos</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__bottom" style="margin-top: 0; border-top: none; padding-top: var(--space-2);">
+      <p>© <span id="current-year">2026</span> SangreLima. Propuesta académica UPC.</p>
+    </div>
+  </footer>
+
+  <script src="assets/scripts/main.js" defer></script>
+  <script src="assets/scripts/request.js" defer></script>
+</body>
+</html>
